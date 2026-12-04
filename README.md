@@ -12,7 +12,7 @@ Give pages a visual identity of their own, then get the details right on desktop
 
 <p><a href="SKILL.md">Read the skill</a> · <a href="#quick-start">Install</a> · <a href="#website-examples">Website examples</a> · <a href="#reference-library">Reference library</a></p>
 
-<img src="assets/examples/catalog-rounded-menu.png" width="900" alt="Actual catalog website showing a rounded Sort by menu beside its focused trigger" />
+<a href="assets/examples/storefront-desktop.png"><img src="assets/examples/storefront-desktop.png" width="1080" alt="Form &amp; Ember desktop storefront with an ember-red table lamp, warm paper background, and light-setting picker" /></a>
 
 <p><img src="assets/readme-metadata-badges.svg" alt="Specification: SKILL.md · 5 guides · Markdown · Manual copy setup" /></p>
 
@@ -29,40 +29,35 @@ Clean UI gives coding agents concrete design and interaction standards for websi
 
 ## Website examples
 
-Screenshots captured from existing web interfaces using sample data.
+Browser captures from a lighting storefront demo. The desktop view pairs warm paper tones and serif typography with a product image that carries the color.
 
-### Rounded dropdown and settings drawer
+### A rounded menu in motion
 
-The dropdown is one continuous rounded box. The selected row sits inside it, with room for both the top and bottom curves. The phone drawer carries the same treatment across its header, body, and action area.
+The light picker opens from its trigger and closes toward it. The highlighted row sits inside one shell with visibly rounded top and bottom edges.
 
 <p align="center">
-  <img src="assets/examples/rounded-menu-detail.png" width="420" alt="Actual catalog sort menu with rounded top and bottom corners, a focused trigger, and an inset blue selected row" />
-  <img src="assets/examples/appearance-drawer-mobile.jpg" width="260" alt="Actual phone settings drawer with visibly rounded top and bottom corners, a finish picker, and a Done button" />
+  <a href="assets/examples/rounded-menu-closeup.png"><img src="assets/examples/rounded-menu-closeup.png" width="506" alt="Close-up of the light picker with all four corners rounded, an inset selected row, and a checkmark" /></a>
 </p>
 
-### Inventory detail on desktop and phone
-
-The desktop detail groups quantities, batches, and actions in a wide rounded panel. The phone view stacks the same workflow and keeps the bottom actions within reach.
-
-![Desktop inventory detail with a rounded shell, a pinned footer, and a batch ledger](assets/examples/inventory-detail-desktop.png)
-
 <details>
-<summary><strong>See the inventory detail on a phone</strong></summary>
+<summary><strong>Watch the menu open and close (GIF)</strong></summary>
 <br />
 
-<p align="center"><img src="assets/examples/inventory-detail-mobile.png" width="295" alt="Phone inventory sheet with rounded top and bottom corners and a pinned Restock action" /></p>
+<p align="center">
+  <img src="assets/examples/rounded-menu-motion.gif" width="506" alt="The light-setting button compresses, the rounded menu opens from the button, and the menu recedes toward the same button" />
+</p>
 
 </details>
 
-<details>
-<summary><strong>How the trigger and popup move together</strong></summary>
-<br />
+[Popup motion guide](references/popup-motion.md) · [Rounded menus guide](references/controls-and-menus.md#the-rounded-menu-box)
 
-![An illustration of a filter button at rest, pressed, and expanded into a panel](assets/interaction-preview.svg)
+### The storefront on a phone
 
-Read the [motion guide](references/popup-motion.md) for the opening, closing, and interruption behavior.
+The photograph leads, then the product details, picker, and bag action follow in a single column. The picker can open above its trigger when space below is tight.
 
-</details>
+<p align="center">
+  <a href="assets/examples/storefront-mobile.png"><img src="assets/examples/storefront-mobile.png" width="350" alt="Phone-sized storefront showing the lamp, its price and light options, and the Add to bag button" /></a>
+</p>
 
 ## Reference library
 
